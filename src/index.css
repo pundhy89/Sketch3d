@@ -1,0 +1,104 @@
+@import "tailwindcss";
+
+:root,
+[data-theme="dark"] {
+  --paper: #16171b;
+  --ink: #f2f3f6;
+  --muted: rgba(242, 243, 246, 0.62);
+  --panel: rgba(28, 30, 36, 0.92);
+  --panel-solid: #1e2026;
+  --line: rgba(255, 255, 255, 0.12);
+  --chip-bg: rgba(255, 255, 255, 0.08);
+  --chip-hover: rgba(255, 255, 255, 0.14);
+  --active-bg: #f2f3f6;
+  --active-ink: #16171b;
+  --accent: #ff6b35;
+  --accent-soft: rgba(255, 107, 53, 0.18);
+  --sat: env(safe-area-inset-top, 0px);
+  --sab: env(safe-area-inset-bottom, 0px);
+  --sal: env(safe-area-inset-left, 0px);
+  --sar: env(safe-area-inset-right, 0px);
+}
+
+[data-theme="light"] {
+  --paper: #f3eee4;
+  --ink: #232428;
+  --muted: rgba(35, 36, 40, 0.62);
+  --panel: rgba(255, 255, 255, 0.94);
+  --panel-solid: #ffffff;
+  --line: rgba(35, 36, 40, 0.12);
+  --chip-bg: rgba(35, 36, 40, 0.06);
+  --chip-hover: rgba(35, 36, 40, 0.11);
+  --active-bg: #232428;
+  --active-ink: #ffffff;
+  --accent: #ff6b35;
+  --accent-soft: rgba(255, 107, 53, 0.14);
+}
+
+* {
+  box-sizing: border-box;
+  -webkit-tap-highlight-color: transparent;
+}
+
+html,
+body,
+#root {
+  margin: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  overscroll-behavior: none;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+.font-mono-num {
+  font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+.no-scrollbar {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+/* Custom range slider matching Feather Studio theme */
+.sketch-range {
+  accent-color: var(--accent);
+  height: 24px;
+}
+
+/* Ensure WebGL canvas stays touch-dedicated and unblocked */
+.sketch-canvas {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  display: block;
+  touch-action: none;
+}
+
+/* Custom color input circle */
+.color-picker-dot {
+  -webkit-appearance: none;
+  appearance: none;
+  border: 2px solid rgba(255, 255, 255, 0.85);
+  box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.25);
+  border-radius: 9999px;
+  padding: 0;
+  cursor: pointer;
+  overflow: hidden;
+}
+.color-picker-dot::-webkit-color-swatch-wrapper {
+  padding: 0;
+}
+.color-picker-dot::-webkit-color-swatch {
+  border: none;
+  border-radius: 9999px;
+}

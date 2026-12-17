@@ -1,0 +1,6 @@
+{
+  "name": "Sketch 3D",
+  "description": "Aplikasi sketsa spasial 3D dengan auto-correct bentuk geometri, manajemen layer, dan pengukuran satuan presisi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
